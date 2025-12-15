@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/lightning_final_report/__init__.py
+src/lightning_final_report.egg-info/PKG-INFO
+src/lightning_final_report.egg-info/SOURCES.txt
+src/lightning_final_report.egg-info/dependency_links.txt
+src/lightning_final_report.egg-info/top_level.txt

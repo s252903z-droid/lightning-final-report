@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyTorch Lightning
+lightning_logs/
+
+# Dataset
+data/
+
+# Pytest
+.pytest_cache/
+
+# OS
+.DS_Store
